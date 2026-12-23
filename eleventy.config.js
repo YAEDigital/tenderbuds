@@ -43,7 +43,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("validPhotos", (items) => (Array.isArray(items) ? items : []).filter((i) => i && i.photo));
 
   // Markdown: raw HTML in a post is shown as text, never run
-  eleventyConfig.amendLibrary("md", (md) => md.set({ html: false }));
+  eleventyConfig.amendLibrary("md", (md) => md.set({ html: false, breaks: true }));
 
   eleventyConfig.addFilter("first", (arr, n) => (arr || []).slice(0, n));
 
