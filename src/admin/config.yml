@@ -1,0 +1,133 @@
+# Tender Buds website updates (Sveltia CMS).
+# The site lives at https://yaedigital.github.io/tenderbuds/ (a GitHub project site, so everything sits under /tenderbuds/).
+
+backend:
+  name: github
+  repo: YAEDigital/tenderbuds
+  branch: main
+  # Staff sign in by pasting a key (token). No OAuth server exists, so hide that button.
+  auth_methods: [token]
+
+publish_mode: simple
+
+app_title: Tender Buds – Website updates
+site_url: https://yaedigital.github.io/tenderbuds
+display_url: https://yaedigital.github.io/tenderbuds
+# Absolute, because admin/ is copied as-is (not rewritten) and Sveltia fetches it from the page URL.
+logo:
+  src: /tenderbuds/logo.svg
+
+media_folder: src/photos/uploads
+# Keep this WITHOUT /tenderbuds: the build adds the prefix to every root-relative path in the HTML.
+public_folder: /photos/uploads
+
+# Dates in file names use the editor's local time (default is UTC, which gives yesterday after ~18:30 IST).
+slug:
+  timezone: local
+
+# Every uploaded picture is shrunk (longest side 1600 px) and saved as WebP.
+media_libraries:
+  default:
+    config:
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 80
+          width: 1600
+          height: 1600
+
+collections:
+  - name: updates
+    label: Updates / Notices
+    label_singular: Update
+    description: News, notices and events shown on the Updates page of the website.
+    folder: src/updates
+    extension: md
+    format: frontmatter
+    create: true
+    delete: true
+    slug: '{{year}}-{{month}}-{{day}}-{{slug}}'
+    # Sveltia builds the preview link as <origin of site_url> + preview_path (it DROPS the /tenderbuds path from site_url),
+    # so the /tenderbuds prefix has to be written here.
+    preview_path: '/tenderbuds/updates/{{slug}}/'
+    summary: '{{date | date(''DD MMM YYYY'')}} · {{title}}'
+    sortable_fields:
+      fields: [date, title]
+      default:
+        field: date
+        direction: descending
+    fields:
+      - name: title
+        label: Title
+        widget: string
+        hint: 'e.g. School closed on Monday for Diwali'
+      - name: date
+        label: Date
+        widget: datetime
+        type: date
+        format: 'YYYY-MM-DD'
+        default: '{{now}}'
+        hint: The date shown on the website.
+      - name: type
+        label: Type
+        widget: select
+        options: [Notice, Event, Celebration]
+        default: Notice
+      - name: cover
+        label: Main photo
+        widget: image
+        required: false
+        hint: One main photo (optional)
+      - name: photos
+        label: More photos
+        widget: image
+        multiple: true
+        required: false
+        hint: More photos (optional)
+      - name: body
+        label: Message
+        widget: markdown
+        modes: [rich_text]
+        buttons: [bold, italic, link, bulleted-list, numbered-list]
+        hint: Write the full message here. Keep it short and clear.
+
+  - name: gallery
+    label: Photo gallery
+    files:
+      - name: gallery
+        label: Photo gallery
+        file: src/_data/gallery.json
+        format: json
+        fields:
+          - name: items
+            label: Photos
+            label_singular: Photo
+            widget: list
+            hint: Drag to change the order. Use the + button to add a photo.
+            fields:
+              - name: photo
+                label: Photo
+                widget: image
+              - name: caption
+                label: Caption
+                widget: string
+                hint: "Short and plain, e.g. Art time in class. Don't write children's names."
+
+  - name: settings
+    label: Admissions banner
+    files:
+      - name: settings
+        label: Admissions banner
+        file: src/_data/settings.json
+        format: json
+        fields:
+          - name: banner_show
+            label: Show the banner line at the top of the home page
+            widget: boolean
+            default: true
+          - name: banner_text
+            label: Banner text
+            widget: string
+            required: false
+            hint: 'e.g. Admissions open · June 2027'

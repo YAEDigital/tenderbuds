@@ -1,0 +1,96 @@
+{%- set isHome = (page.url == "/") -%}
+{%- set pre = "" if isHome else "/" -%}
+{%- set desc = description or (page | excerpt(155)) or "Update from Tender Buds Nursery School, Salisbury Park, Pune." -%}
+{%- set fullTitle = title if isHome else (title + " | Tender Buds Nursery School") -%}
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ fullTitle }}</title>
+<meta name="description" content="{{ desc }}">
+{% if noPopup %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.url | encodeUrl }}">{% endif %}
+<meta name="theme-color" content="#FFF9F0">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ ogTitle or fullTitle }}">
+<meta property="og:description" content="{{ ogDescription or desc }}">
+<meta property="og:type" content="{{ 'website' if isHome else 'article' }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url | encodeUrl }}">
+<meta property="og:image" content="{{ site.url }}/photos/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ ogTitle or fullTitle }}">
+<meta name="twitter:description" content="{{ ogDescription or desc }}">
+<meta name="twitter:image" content="{{ site.url }}/photos/og.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+{% if isHome %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Preschool","name":"Tender Buds Nursery School",
+ "url":"{{ site.url }}/","image":"{{ site.url }}/photos/og.jpg","logo":"{{ site.url }}/logo-512.png","foundingDate":"2002",
+ "sameAs":["https://www.instagram.com/tenderbudsnurseryschool/"],
+ "address":{"@type":"PostalAddress","streetAddress":"Lane No 8, Gulmohar Housing Society, Near Unity Bakery, Salisbury Park","addressLocality":"Pune","addressRegion":"Maharashtra","postalCode":"411037","addressCountry":"IN"},
+ "telephone":"+919922966552","areaServed":["Salisbury Park","Market Yard","Gultekadi","Bibwewadi","Maharshi Nagar"],
+ "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"12:00"}]}
+</script>
+{% endif %}
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="{{ '#top' if isHome else '/' }}" aria-label="Tender Buds Nursery School home">
+      <img class="logo-img" src="/logo-mark.svg" alt="Tender Buds Nursery School logo" width="44" height="48">
+      <span>Tender Buds<small>NURSERY SCHOOL · PUNE<span class="since-line"> · SINCE 2002</span></small></span>
+    </a>
+    <nav class="main" id="nav" aria-label="Main">
+      <a href="{{ pre }}#classes">Classes</a>
+      <a href="{{ pre }}#petals">How we teach</a>
+      <a href="{{ pre }}#day">A day here</a>
+      <a href="{{ pre }}#admissions">Admissions</a>
+      <a href="/updates/">Updates</a>
+      <a href="{{ pre }}#faq">FAQ</a>
+      <a href="{{ pre }}#contact">Contact</a>
+      <a class="btn leaf sm" href="{{ pre }}#enquire">Enquire</a>
+    </nav>
+    <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+{{ content | safe }}
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><a class="flogo" href="{{ '#top' if isHome else '/' }}"><img src="/logo.svg" alt="Tender Buds Nursery School logo" width="87" height="90" loading="lazy"></a><h4>Tender Buds Nursery School</h4><p>Lane No 8, Gulmohar Housing Society, near Unity Bakery, Salisbury Park, Pune 411037</p><p style="margin-top:8px"><a data-tel href="{{ links.tel }}">{{ site.phoneShown }}</a></p>
+        <p style="margin-top:8px">{% include "instagram-link.njk" %}</p></div>
+      <div><h4>School</h4><ul><li><a href="{{ pre }}#classes">Classes</a></li><li><a href="{{ pre }}#petals">How we teach</a></li><li><a href="{{ pre }}#admissions">Admissions</a></li><li><a href="/updates/">Updates</a></li><li><a href="/class-checker/">Class checker</a></li></ul></div>
+      <div><h4>Policies</h4><ul><li><a href="/legal/#terms">Terms of use</a></li><li><a href="/legal/#privacy">Privacy policy</a></li><li><a href="/legal/#disclaimer">Disclaimer</a></li><li><a href="/legal/#photos">Photo consent</a></li></ul></div>
+    </div>
+    <p class="fine">© <span id="yr"></span> Tender Buds Nursery School.</p>
+  </div>
+</footer>
+<div class="yae-band">
+  <div class="wrap">
+    <img src="/yae-logo.svg" alt="YAE Digital" width="70" height="24" loading="lazy">
+    <p>Website designed and built by YAE Digital, Pune. <a href="https://yaedigital.com/" target="_blank" rel="noopener">Need a website for your school? yaedigital.com</a></p>
+  </div>
+</div>
+
+<div class="bar" aria-label="Quick contact">
+  <a class="btn ghost" data-tel-btn href="{{ links.tel }}">Call</a>
+  <a class="btn wa" data-wa="Hi, I'd like to know about admissions at Tender Buds." href="{{ "Hi, I'd like to know about admissions at Tender Buds." | wa(site.phone) }}" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn leaf" data-open-lead href="{{ pre }}#enquire">Book a visit</a>
+</div>
+{% if not noPopup %}{% include "lead-popup.njk" %}{% endif %}
+
+<script src="/main.js"></script>
+{% if not noPopup %}<script src="/lead-popup.js" defer></script>{% endif %}
+{% if isHome and gallery.items and gallery.items.length %}<script src="/gallery.js" defer></script>{% endif %}
+</body>
+</html>

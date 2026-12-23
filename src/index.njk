@@ -1,0 +1,241 @@
+---
+layout: base.njk
+title: Tender Buds Nursery School, Salisbury Park, Pune | Playgroup, Nursery, Jr KG, Sr KG
+description: Tender Buds Nursery School in Gulmohar Society, Salisbury Park, Pune. Playgroup, Nursery, Junior KG and Senior KG for ages 2 to 6. Admissions open for June 2027. Book a visit or enquire on WhatsApp.
+ogTitle: Tender Buds Nursery School, Salisbury Park, Pune
+ogDescription: Playgroup to Senior KG, ages 2 to 6. Admissions open for June 2027.
+---
+{% import "macros.njk" as m %}
+{% set latest = collections.updatesNewest | first(3) %}
+<main id="top">
+<section class="hero">
+  <i class="blob a"></i><i class="blob b"></i>
+  <div class="wrap">
+    <div>
+      <p class="since-hero" aria-label="Since 2002">
+        <span class="since-txt" aria-hidden="true"><span class="since-top"><i>✿</i> Since</span><span class="since-num">2002</span></span>
+        <svg class="since-sun" viewBox="0 0 100 100" aria-hidden="true"><g stroke="#F2A93B" stroke-width="7" stroke-linecap="round"><path d="M50 6v14M50 80v14M6 50h14M80 50h14M19 19l10 10M71 71l10 10M81 19L71 29M29 71L19 81"/></g><circle cx="50" cy="50" r="22" fill="#F2A93B"/><circle cx="50" cy="50" r="13" fill="#FFF1D6"/></svg>
+      </p>
+      {% if settings.banner_show and settings.banner_text %}<p class="kicker">{{ settings.banner_text }}</p>{% endif %}
+      <h1>A gentle first school, right here in <em>Salisbury Park</em></h1>
+      <p class="lede">Playgroup, Nursery, Junior KG and Senior KG in a small, caring school where every teacher knows your child by name.</p>
+      <div class="chips">
+        <span class="chip"><i></i>Ages 2 to 6</span>
+        <span class="chip"><i></i>Morning batches</span>
+        <span class="chip"><i></i>Small class sizes</span>
+        <span class="chip"><i></i>Gulmohar Society, Lane 8</span>
+      </div>
+      <div class="cta-row">
+        <a class="btn leaf" data-open-lead href="#enquire">Book a school visit</a>
+        <a class="btn wa" data-wa="Hi, I'd like to know about admissions at Tender Buds." href="{{ "Hi, I'd like to know about admissions at Tender Buds." | wa(site.phone) }}" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn ghost" href="/class-checker/">Which class is my child in?</a>
+      </div>
+    </div>
+
+    <form class="formcard" id="enquire" novalidate>
+      <h2>Enquire in 30 seconds</h2>
+      <p class="s">We reply the same day during school hours.</p>
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" autocomplete="name" required>
+      <label for="f-phone">Mobile number</label>
+      <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" required>
+      <label for="f-class">Class you're looking for</label>
+      <select id="f-class" name="class" required>
+        <option value="" disabled selected>Choose a class</option>
+        <option>Playgroup (2 to 3 years)</option>
+        <option>Nursery (3 to 4 years)</option>
+        <option>Junior KG (4 to 5 years)</option>
+        <option>Senior KG (5 to 6 years)</option>
+        <option>Not sure yet</option>
+      </select>
+      <label class="consent"><input type="checkbox" id="f-ok" required><span>I agree to be contacted about my enquiry and accept the <a href="/legal/#privacy">Privacy Policy</a>.</span></label>
+      <button class="btn leaf" type="submit">Send enquiry on WhatsApp</button>
+      <p class="note" id="f-note" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+<section class="band" id="why">
+  <div class="wrap">
+    <div class="about">
+      <div class="about-text">
+        <p class="kicker">Why parents choose us</p>
+        <h2>Small school. Big care.</h2>
+        <p class="lede">The things parents ask about first, answered plainly.</p>
+      </div>
+      <figure class="about-photo"><img src="/photos/about.webp" alt="Inside Tender Buds Nursery School" loading="lazy" decoding="async" onerror="this.closest('.about').classList.add('noimg')"></figure>
+    </div>
+    <div class="grid g3">
+      <div class="tile reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg></div><h3>Teachers who know your child</h3><p>Small batches, so no child is lost in a crowd. You speak to the class teacher directly.</p></div>
+      <div class="tile reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Safe and clean</h3><p>Secure entry, pick-up only by people you name, and classrooms and washrooms cleaned every day.</p></div>
+      <div class="tile reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg></div><h3>Learning through play</h3><p>Stories, rhymes, art, puzzles and free play. Children learn letters and numbers without pressure.</p></div>
+      <div class="tile reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.800 7 11 7 11Z"/><circle cx="12" cy="10" r="2.500"/></svg></div><h3>Five minutes from home</h3><p>Inside Gulmohar Society, close to Market Yard, Gultekadi, Maharshi Nagar and Bibwewadi.</p></div>
+      <div class="tile reveal"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Easy settling in</h3><p>Shorter first days, a parent nearby in week one, and daily updates until your child is happy.</p></div>
+      <div class="tile reveal"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5Z"/></svg></div><h3>Always reachable</h3><p>Message the school on WhatsApp and get an answer from a person, not a call centre.</p></div>
+    </div>
+  </div>
+</section>
+<section id="classes">
+  <div class="wrap">
+    <p class="kicker">Classes by age</p>
+    <h2>Four classes, ages 2 to 6</h2>
+    <p class="lede">Age is counted on 31 December of the joining year, as per Maharashtra rules.</p>
+    <div class="grid g4">
+      <article class="cls reveal" style="--c:#E8604F"><h3>Playgroup</h3><span class="age">2 to 3 years</span><ul><li>Settling in away from home</li><li>Rhymes, stories, sand and water play</li><li>First words and sharing</li></ul><a href="#enquire" data-pick="Playgroup (2 to 3 years)">Enquire for Playgroup →</a></article>
+      <article class="cls reveal" style="--c:#F2A93B"><h3>Nursery</h3><span class="age">3 to 4 years</span><ul><li>Letter sounds and picture talk</li><li>Counting, colours and shapes</li><li>Crayons, scissors and craft</li></ul><a href="#enquire" data-pick="Nursery (3 to 4 years)">Enquire for Nursery →</a></article>
+      <article class="cls reveal" style="--c:#2F7D3A"><h3>Junior KG</h3><span class="age">4 to 5 years</span><ul><li>Phonics and first reading</li><li>Writing letters and numbers</li><li>Simple sums through games</li></ul><a href="#enquire" data-pick="Junior KG (4 to 5 years)">Enquire for Jr KG →</a></article>
+      <article class="cls reveal" style="--c:#5B8FD6"><h3>Senior KG</h3><span class="age">5 to 6 years</span><ul><li>Reading short sentences</li><li>Addition and subtraction</li><li>Ready for Std 1 interviews</li></ul><a href="#enquire" data-pick="Senior KG (5 to 6 years)">Enquire for Sr KG →</a></article>
+    </div>
+    <div class="checker">
+      <div><b>Not sure which class?</b><br>Enter your child's date of birth and we'll tell you. Nothing is stored.</div>
+      <a class="btn leaf" href="/class-checker/">Check my child's class</a>
+    </div>
+  </div>
+</section>
+
+<section class="petals" id="petals">
+  <div class="wrap center">
+    <p class="kicker">How we teach</p>
+    <h2>The Five Petals of a Tender Bud</h2>
+    <p class="lede">Every day touches all five: body, mind, hands, heart and calm. Tap a petal to see what it looks like in class.</p>
+    <div class="stage" id="stage">
+      <div class="fan" id="fan">
+        <svg class="shadow" viewBox="0 0 1100 650" aria-hidden="true"><g id="g-shadow"></g></svg>
+        <svg class="l1 ring" viewBox="0 0 1100 650" aria-hidden="true"><defs id="defs"></defs><g id="g-ring"></g></svg>
+        <svg class="l2" viewBox="0 0 1100 650" role="group" aria-label="Five learning areas"><g id="g-seg"></g></svg>
+        <svg class="l3" viewBox="0 0 1100 650" aria-hidden="true"><g id="g-badge"></g></svg>
+        <div class="hub"><div>Tender Buds<span>Five Petals</span></div></div>
+      </div>
+    </div>
+    <div class="petal-tabs" id="petal-tabs" role="tablist" aria-label="Learning areas"></div>
+    <div class="petal-detail" id="petal-detail" role="tabpanel" aria-live="polite" style="text-align:left"></div>
+  </div>
+</section>
+
+<section class="band" id="day">
+  <div class="wrap">
+    <p class="kicker">A day at Tender Buds</p>
+    <h2>What a morning looks like</h2>
+    <p class="lede">A steady routine helps small children feel safe. Timings below are a sample for the morning batch.</p>
+    <div class="day">
+      <div class="reveal"><span>9:00</span><b>Welcome</b><p>Greeting, bags away, free play.</p></div>
+      <div class="reveal"><span>9:20</span><b>Circle time</b><p>Prayer, rhymes, day and weather.</p></div>
+      <div class="reveal"><span>9:45</span><b>Learning</b><p>Letters, numbers or a theme.</p></div>
+      <div class="reveal"><span>10:30</span><b>Snack</b><p>Hand-wash, tiffin together.</p></div>
+      <div class="reveal"><span>10:50</span><b>Create and move</b><p>Art, music, yoga or games.</p></div>
+      <div class="reveal"><span>11:40</span><b>Story and home</b><p>Story, goodbye song, pick-up.</p></div>
+    </div>
+  </div>
+</section>
+
+{% if latest.length %}
+<section id="updates">
+  <div class="wrap">
+    <p class="kicker">News and notices</p>
+    <h2>Latest from Tender Buds</h2>
+    <div class="ugrid">
+      {% for u in latest %}{{ m.card(u) }}{% endfor %}
+    </div>
+    <p class="umore-all"><a class="btn ghost" href="/updates/">See all updates</a></p>
+  </div>
+</section>
+{% endif %}
+
+{% set gitems = gallery.items | validPhotos %}
+{% if gitems.length %}
+<section id="gallery">
+  <div class="wrap">
+    <p class="kicker">Gallery</p>
+    <h2>See the school</h2>
+    <p class="lede">Moments from our classrooms and celebrations. Children appear only with their parents' written consent.</p>
+    <div class="gal" id="gal">
+      {% for g in gitems %}
+      <figure class="gitem">
+        <button type="button" class="gbtn" data-index="{{ loop.index0 }}" aria-label="Enlarge: {{ g.caption or "Photo from Tender Buds Nursery School" }}">
+          <img src="{{ g.photo }}" alt="{{ g.caption or "Photo from Tender Buds Nursery School" }}" loading="lazy" decoding="async">
+        </button>
+        <figcaption>{{ g.caption or "Photo from Tender Buds Nursery School" }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <dialog id="lightbox" class="lightbox" aria-label="Photo viewer">
+      <button type="button" class="lb-close" aria-label="Close">×</button>
+      <button type="button" class="lb-nav lb-prev" aria-label="Previous photo">‹</button>
+      <figure><img id="lb-img" src="" alt=""><figcaption id="lb-cap"></figcaption></figure>
+      <button type="button" class="lb-nav lb-next" aria-label="Next photo">›</button>
+    </dialog>
+  </div>
+</section>
+{% endif %}
+<section class="band" id="admissions">
+  <div class="wrap">
+    <p class="kicker">Admissions 2027-28</p>
+    <h2>Four simple steps</h2>
+    <p class="lede">School starts in June 2027. Seats in each class are limited, so we suggest visiting before January.</p>
+    <ol class="steps">
+      <li class="reveal"><h3>Enquire</h3><p>Send the form or a WhatsApp message with your child's age.</p></li>
+      <li class="reveal"><h3>Visit</h3><p>See the classrooms and meet the teacher. Bring your child along.</p></li>
+      <li class="reveal"><h3>Documents</h3><p>Birth certificate, 2 photos, Aadhaar of child and parent, address proof.</p></li>
+      <li class="reveal"><h3>Confirm</h3><p>Fill the admission form and pay the fee to hold the seat.</p></li>
+    </ol>
+    <div class="checker" style="background:var(--leaf-soft)">
+      <div><b>Fees</b><br>We share the fee sheet for your child's class on WhatsApp or during your visit.</div>
+      <a class="btn wa" data-wa="Hi, please share the fee details for 2027-28." href="{{ "Hi, please share the fee details for 2027-28." | wa(site.phone) }}" target="_blank" rel="noopener">Ask for fees on WhatsApp</a>
+    </div>
+  </div>
+</section>
+<section id="reviews">
+  <div class="wrap">
+    <div class="rev">
+      <div>
+        <h2>Hear it from our parents</h2>
+        <p>The best way to judge a nursery is to ask the parents whose children go there. Read what they say on Google, or come and meet a few at pick-up time.</p>
+        <div class="cta-row" style="margin-top:20px">
+          <a class="btn" data-maps href="{{ links.maps }}" target="_blank" rel="noopener">Read our reviews on Google</a>
+          <a class="btn o" data-review href="{{ links.review }}" target="_blank" rel="noopener">Write a review</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap center">
+    <p class="kicker">Questions parents ask</p>
+    <h2>Before you visit</h2>
+    <div class="faq" style="text-align:left">
+      <details><summary>What age can my child join?</summary><p>Playgroup from 2 years, Nursery from 3, Junior KG from 4 and Senior KG from 5. Age is counted on 31 December of the joining year. Use our class checker if your child's birthday is close to a cut-off.</p></details>
+      <details><summary>What are the school timings?</summary><p>Monday to Friday, 9:00 am to 12:00 noon. Saturday and Sunday are holidays. Playgroup may finish a little earlier in the first weeks.</p></details>
+      <details><summary>Does my child need to be toilet trained?</summary><p>No, not for Playgroup. Our helpers assist the children and we work with you on training. Please send a spare set of clothes every day.</p></details>
+      <details><summary>What should we send for snack?</summary><p>A small, home-made dry snack and a water bottle. Please avoid chips, chocolates and packaged juice. Tell us about any allergy on day one.</p></details>
+      <details><summary>My child cries when I leave. How do you handle it?</summary><p>That's normal in the first two weeks. We start with shorter days, a parent can wait nearby in week one, and the teacher messages you once your child has settled.</p></details>
+      <details><summary>Who can pick up my child?</summary><p>Only the people you name in the admission form. If someone else is coming, message the school first. We don't hand over a child otherwise.</p></details>
+      <details><summary>What are the fees?</summary><p>Fees differ by class. Message us on WhatsApp and we'll send the current fee sheet, or we'll go through it when you visit.</p></details>
+      <details><summary>Can we visit before deciding?</summary><p>Yes, please do. Book a visit with the form above and we'll confirm a time during school hours so you can see a class in progress.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker">Find us</p>
+    <h2>Come and see us</h2>
+    <div class="loc">
+      <div class="info">
+        <h3>Tender Buds Nursery School</h3>
+        <dl>
+          <dt>Address</dt><dd>Lane No 8, Gulmohar Housing Society, near Unity Bakery, Salisbury Park, Pune 411037</dd>
+          <dt>Timings</dt><dd>Monday to Friday, 9:00 am to 12:00 noon<br>Saturday and Sunday closed</dd>
+          <dt>Phone</dt><dd><a data-tel href="{{ links.tel }}">{{ site.phoneShown }}</a></dd>
+          <dt>WhatsApp</dt><dd><a data-wa="Hi, I'd like to visit Tender Buds." href="{{ "Hi, I'd like to visit Tender Buds." | wa(site.phone) }}" target="_blank" rel="noopener">Message the school</a></dd>
+        </dl>
+        <div class="cta-row">
+          <a class="btn leaf" data-dir href="{{ links.dir }}" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn ghost" data-tel-btn href="{{ links.tel }}">Call now</a>
+        </div>
+        <p class="ig-row">{% include "instagram-link.njk" %}</p>
+      </div>
+      <iframe title="Map to Tender Buds Nursery School" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tender+Buds+Nursery+School,+Gulmohar+Housing+Society,+Salisbury+Park,+Pune+411037&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>

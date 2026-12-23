@@ -1,0 +1,14 @@
+{
+  "name": "tenderbuds-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tender Buds Nursery School website (Eleventy, GitHub Pages)",
+  "scripts": {
+    "build": "eleventy",
+    "serve": "eleventy --serve --port 8080"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "3.1.8"
+  }
+}

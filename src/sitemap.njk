@@ -1,0 +1,14 @@
+---
+permalink: /sitemap.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ site.url }}/</loc></url>
+  <url><loc>{{ site.url }}/updates/</loc></url>
+{%- for u in collections.updatesNewest %}
+  <url><loc>{{ site.url }}{{ u.url | encodeUrl }}</loc><lastmod>{{ u.data.date | isoDate }}</lastmod></url>
+{%- endfor %}
+  <url><loc>{{ site.url }}/class-checker/</loc></url>
+  <url><loc>{{ site.url }}/legal/</loc></url>
+</urlset>

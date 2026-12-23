@@ -1,0 +1,19 @@
+{# One update card, used on the home page and on /updates/ #}
+{% macro card(u) %}
+{% set ty = (u.data.type or 'Notice') %}
+{% set ex = u | excerpt %}
+<article class="ucard reveal">
+  <a class="ucard-link" href="{{ u.url | encodeUrl }}">
+    <div class="ucard-media" data-media>
+      <div class="ucard-tile t-{{ ty | lower }}"><span>{{ ty }}</span></div>
+      {% if u.data.cover %}<img class="ucard-img" src="{{ u.data.cover }}" alt="" loading="lazy" decoding="async" onerror="this.closest('[data-media]').classList.add('broken')">{% endif %}
+    </div>
+    <div class="ucard-body">
+      <p class="umeta"><span class="utype t-{{ ty | lower }}">{{ ty }}</span> <time datetime="{{ u.data.date | isoDate }}">{{ u.data.date | niceDate }}</time></p>
+      <h3>{{ u.data.title }}</h3>
+      {% if ex %}<p class="uex">{{ ex }}</p>{% endif %}
+      <span class="umore">Read more →</span>
+    </div>
+  </a>
+</article>
+{% endmacro %}

@@ -1,0 +1,27 @@
+---
+layout: base.njk
+title: Updates
+description: News, notices and celebrations from Tender Buds Nursery School, Salisbury Park, Pune.
+permalink: /updates/
+---
+{% import "macros.njk" as m %}
+<main id="top">
+<section class="uhead">
+  <div class="wrap">
+    <p class="kicker">News and notices</p>
+    <h1>Updates from Tender Buds</h1>
+    <p class="lede">Notices, events and celebrations from the school, newest first.</p>
+  </div>
+</section>
+<section class="ulist">
+  <div class="wrap">
+    {% if collections.updatesNewest.length %}
+    <div class="ugrid">
+      {% for u in collections.updatesNewest %}{{ m.card(u) }}{% endfor %}
+    </div>
+    {% else %}
+    <p class="lede">No updates yet. Please check back soon.</p>
+    {% endif %}
+  </div>
+</section>
+</main>

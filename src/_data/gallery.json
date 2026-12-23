@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "photo": "/photos/gallery-01.webp",
+      "caption": "Diwali celebration in class"
+    },
+    {
+      "photo": "/photos/gallery-02.webp",
+      "caption": "Yellow art and decorations"
+    },
+    {
+      "photo": "/photos/gallery-03.webp",
+      "caption": "Teachers and children in yellow"
+    },
+    {
+      "photo": "/photos/gallery-04.webp",
+      "caption": "Dandiya celebration"
+    },
+    {
+      "photo": "/photos/gallery-05.webp",
+      "caption": "Little ones in our classroom"
+    },
+    {
+      "photo": "/photos/gallery-06.webp",
+      "caption": "Dandiya fun with sticks"
+    },
+    {
+      "photo": "/photos/gallery-07.webp",
+      "caption": "Little ones dressed in yellow"
+    },
+    {
+      "photo": "/photos/gallery-08.webp",
+      "caption": "Dandiya celebration for the little ones"
+    }
+  ]
+}

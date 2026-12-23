@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(!location.pathname.endsWith("/"))location.replace(location.pathname+"/"+location.search+location.hash)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which class is my child in? | Tender Buds Nursery School</title>
+<link rel="canonical" href="https://yaedigital.github.io/tenderbuds/class-checker/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="description" content="Enter your child's date of birth to see which class they can join at Tender Buds Nursery School, Salisbury Park, Pune: Playgroup, Nursery, Jr KG or Sr KG.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FFF9F0; --card:#FFFFFF; --ink:#23311F; --muted:#5A6656; --line:#E8E1D3;
+  --leaf:#2F7D3A; --leaf-dark:#215A29; --sun:#F2A93B; --sky:#E6F2FB; --warn:#9A4A12;
+  --display:"Fredoka", ui-rounded, system-ui, sans-serif;
+  --sans:"Nunito Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:32px 16px 56px}
+.brand{font:600 15px var(--display);color:var(--leaf);letter-spacing:.3px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:52px;width:auto;flex:none}
+footer{background:var(--ink);color:#DDE5D9;padding:36px 16px 24px;font-size:15px;margin-top:20px}
+footer .wrap{padding:0 0 0;margin:0 auto}
+footer h4{font:600 17px var(--display);color:#fff;margin-bottom:8px}
+footer a{color:#fff}
+.flogo{display:inline-block;background:#fff;border-radius:18px;padding:8px 10px;margin-bottom:12px}
+.flogo img{display:block;height:84px;width:auto}
+.ig{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.ig svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ig svg .dot{fill:currentColor;stroke:none}
+footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:22px;padding-top:14px;font-size:13.5px;opacity:.8}
+.yae-band{background:#F3EEE3;color:#3d4a39;font-size:13.5px;padding:12px 16px;border-top:1px solid var(--line)}
+.yae-band .wrap{display:flex;align-items:center;justify-content:center;gap:14px;padding:0;max-width:640px}
+.yae-band img{height:24px;width:auto;flex:none}
+.yae-band p{margin:0;line-height:1.4}
+.yae-band a{color:var(--leaf);font-weight:700}
+@media (max-width:560px){.yae-band .wrap{align-items:flex-start}}
+
+h1{font:600 clamp(28px,7vw,38px)/1.15 var(--display);margin:8px 0 10px}
+.lede{color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:24px;box-shadow:0 2px 0 var(--line)}
+label{display:block;font-weight:700;margin-bottom:8px}
+.row{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:10px}
+select,button{font:inherit;border-radius:12px}
+select{width:100%;padding:12px 10px;border:1.5px solid var(--line);background:#fff;color:var(--ink);appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);
+  background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+select:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.year{margin-top:16px}
+.hint{font-size:14px;color:var(--muted);margin-top:8px}
+button.go{margin-top:18px;width:100%;padding:14px;border:0;background:var(--leaf);color:#fff;font-weight:700;font-size:18px;cursor:pointer}
+button.go:hover{background:var(--leaf-dark)}
+#result{margin-top:20px}
+.res{border-radius:16px;padding:20px;background:var(--sky)}
+.res .k{font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}
+.res .cls{font:600 34px/1.1 var(--display);color:var(--leaf);margin:6px 0 8px}
+.res.too .cls,.res.over .cls{color:var(--warn);font-size:26px}
+.res p+p{margin-top:6px}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.cta a{display:block;text-align:center;padding:13px 10px;border-radius:12px;font-weight:700;text-decoration:none}
+.wa{background:#1F8A4C;color:#fff}.visit{background:#fff;color:var(--leaf);border:1.5px solid var(--leaf)}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15.5px}
+th,td{text-align:left;padding:10px 8px;border-top:1px solid var(--line)}
+th{font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;border-top:0}
+td:first-child{font-weight:700}
+tr.on td{background:#FFF3DC}
+h2{font:600 22px var(--display)}
+.small{font-size:14px;color:var(--muted);margin-top:14px}
+@media (max-width:420px){.row{grid-template-columns:1fr 1fr}.row select:last-child{grid-column:1/-1}.cta{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <a class="brand" href="../" style="text-decoration:none"><img src="../logo-mark.svg" alt="Tender Buds Nursery School logo" width="44" height="48"><span>← Tender Buds Nursery School · Salisbury Park, Pune</span></a>
+  <h1>Which class is my child in?</h1>
+  <p class="lede">Enter your child's date of birth to see which class they can join. Nothing you enter leaves this page.</p>
+
+  <form class="card" id="f" novalidate>
+    <label id="dobl">Child's date of birth</label>
+    <div class="row" role="group" aria-labelledby="dobl">
+      <select id="d" aria-label="Day" required></select>
+      <select id="m" aria-label="Month" required></select>
+      <select id="y" aria-label="Year" required></select>
+    </div>
+    <div class="year">
+      <label for="ay">Joining in</label>
+      <select id="ay"></select>
+    </div>
+    <button class="go" type="submit">Show my child's class</button>
+    <div id="result" aria-live="polite"></div>
+  </form>
+
+  <section class="card">
+    <h2>Age guide</h2>
+    <table>
+      <thead><tr><th>Class</th><th id="ageh">Age</th></tr></thead>
+      <tbody id="tbl"></tbody>
+    </table>
+    <p class="small" id="rule"></p>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="flogo" href="../"><img src="../logo.svg" alt="Tender Buds Nursery School logo" width="87" height="90"></a>
+    <h4>Tender Buds Nursery School</h4>
+    <p>Lane No 8, Gulmohar Housing Society, near Unity Bakery, Salisbury Park, Pune 411037</p>
+    <p style="margin-top:8px"><a class="ig" href="https://www.instagram.com/tenderbudsnurseryschool/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" class="dot"/></svg>Follow us on Instagram</a></p>
+    <p class="fine">© <span id="yr"></span> Tender Buds Nursery School.</p>
+  </div>
+</footer>
+<script>document.getElementById("yr").textContent=new Date().getFullYear()</script>
+<div class="yae-band">
+  <div class="wrap">
+    <img src="../yae-logo.svg" alt="YAE Digital" width="70" height="24">
+    <p>Website designed and built by YAE Digital, Pune. <a href="https://yaedigital.com/" target="_blank" rel="noopener">Need a website for your school? yaedigital.com</a></p>
+  </div>
+</div>
+
+<script>
+/* ===== School settings: confirm these with Tender Buds before going live ===== */
+const SCHOOL = {
+  whatsapp: "919922966552",            // school's number (confirm it is on WhatsApp)
+  visitUrl: "../#enquire",              // enquiry form; swap for the Google Calendar booking link later
+  ageOn: { month: 12, day: 31 },       // age counted on this date of the joining year (Maharashtra: 31 Dec)
+  firstMonth: 6,                       // academic year starts in June
+  years: [2027, 2026],                 // joining years offered; first is the default
+  classes: [                           // minimum completed age in years on the ageOn date
+    { name: "Playgroup", min: 2 },
+    { name: "Nursery",   min: 3 },
+    { name: "Jr KG",     min: 4 },
+    { name: "Sr KG",     min: 5 },
+  ],
+  after: "Std 1",                      // shown when the child is too old for Sr KG
+};
+/* ============================================================================= */
+
+const $ = (id) => document.getElementById(id);
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const opt = (v, t, ph) => `<option value="${v}"${ph ? " disabled selected" : ""}>${t}</option>`;
+const fmt = (y, m, d) => `${d} ${MONTHS[m - 1]} ${y}`;
+const ayLabel = (y) => `June ${y} (${y}-${String((y + 1) % 100).padStart(2, "0")})`;
+
+$("d").innerHTML = opt("", "Day", 1) + Array.from({length: 31}, (_, i) => opt(i + 1, i + 1)).join("");
+$("m").innerHTML = opt("", "Month", 1) + MONTHS.map((n, i) => opt(i + 1, n)).join("");
+const topYear = SCHOOL.years[0] - SCHOOL.classes[0].min + 1;
+$("y").innerHTML = opt("", "Year", 1) + Array.from({length: 9}, (_, i) => opt(topYear - i, topYear - i)).join("");
+$("ay").innerHTML = SCHOOL.years.map((y) => opt(y, ayLabel(y))).join("");
+
+// Completed whole years on the cut-off date of the joining year.
+function ageOn(by, bm, bd, year) {
+  const { month, day } = SCHOOL.ageOn;
+  let a = year - by;
+  if (bm > month || (bm === month && bd > day)) a--;
+  return a;
+}
+
+// Birth-date window for each class in a given joining year.
+function windowFor(min, year) {
+  const { month, day } = SCHOOL.ageOn;
+  const latestY = year - min, earliestY = year - min - 1;
+  const next = new Date(earliestY, month - 1, day + 1); // day after the cut-off, one year earlier
+  return `${fmt(next.getFullYear(), next.getMonth() + 1, next.getDate())} to ${fmt(latestY, month, day)}`;
+}
+
+function renderTable(year, active) {
+  $("ageh").textContent = `Born between (for ${ayLabel(year)})`;
+  $("tbl").innerHTML = SCHOOL.classes.map((c) =>
+    `<tr${c.name === active ? ' class="on"' : ""}><td>${c.name}</td><td>${windowFor(c.min, year)}</td></tr>`).join("");
+  const { month, day } = SCHOOL.ageOn;
+  $("rule").textContent = `Age is counted on ${day} ${new Date(2000, month - 1).toLocaleString("en-IN", {month: "long"})} ${year}, as per Maharashtra pre-primary rules. Born near a cut-off? Talk to us. We'll help you decide.`;
+}
+
+function cta(text) {
+  const wa = `https://wa.me/${SCHOOL.whatsapp}?text=${encodeURIComponent(text)}`;
+  return `<div class="cta"><a class="wa" href="${wa}" target="_blank" rel="noopener">Ask on WhatsApp</a>
+          <a class="visit" href="${SCHOOL.visitUrl}">Book a school visit</a></div>`;
+}
+
+$("f").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const d = +$("d").value, m = +$("m").value, y = +$("y").value, year = +$("ay").value;
+  const out = $("result");
+  if (!d || !m || !y) { out.innerHTML = `<p class="hint">Please choose the day, month and year.</p>`; return; }
+  const dob = new Date(y, m - 1, d);
+  if (dob.getMonth() !== m - 1) { out.innerHTML = `<p class="hint">${MONTHS[m - 1]} doesn't have ${d} days. Please check the date.</p>`; return; }
+
+  const age = ageOn(y, m, d, year);
+  const cls = SCHOOL.classes;
+  const idx = cls.findLastIndex((c) => age >= c.min);
+  const first = cls[0], last = cls[cls.length - 1];
+  const { month, day } = SCHOOL.ageOn;
+  const cut = `${day} ${MONTHS[month - 1]} ${year}`;
+
+  if (idx === -1) {
+    const join = y + first.min + (m > month || (m === month && d > day) ? 1 : 0);
+    out.innerHTML = `<div class="res too"><div class="k">${ayLabel(year)}</div>
+      <div class="cls">A little young for ${first.name} this year</div>
+      <p>Your child can join <b>${first.name}</b> in <b>${ayLabel(join)}</b>.</p>
+      <p>Admissions for that batch usually open the November before. Message us and we'll remind you.</p>
+      ${cta(`Hi, my child was born on ${fmt(y, m, d)}. Please tell me when admissions open for ${first.name} in June ${join}.`)}</div>`;
+    renderTable(year, null);
+  } else if (age > last.min) {
+    out.innerHTML = `<div class="res over"><div class="k">${ayLabel(year)}</div>
+      <div class="cls">Ready for ${SCHOOL.after}</div>
+      <p>On ${cut} your child will be ${age}, which is past our Sr KG age. Primary schools take children into ${SCHOOL.after} at this age.</p></div>`;
+    renderTable(year, null);
+  } else {
+    const c = cls[idx];
+    out.innerHTML = `<div class="res"><div class="k">${ayLabel(year)}</div>
+      <div class="cls">${c.name}</div>
+      <p>Your child will be <b>${age} years old</b> on ${cut}, so they fit <b>${c.name}</b> at Tender Buds.</p>
+      ${cta(`Hi, I'd like to know about ${c.name} admission for ${ayLabel(year)}. My child was born on ${fmt(y, m, d)}.`)}</div>`;
+    renderTable(year, c.name);
+  }
+  out.scrollIntoView({ behavior: "smooth", block: "nearest" });
+});
+
+$("ay").addEventListener("change", () => renderTable(+$("ay").value, null));
+renderTable(SCHOOL.years[0], null);
+</script>
+</body>
+</html>

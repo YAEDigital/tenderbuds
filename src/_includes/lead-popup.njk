@@ -1,0 +1,35 @@
+{# "Book a school visit" popup. Opened by lead-popup.js; the WhatsApp number comes from site.json. #}
+<dialog id="lead-dialog" class="lead" aria-labelledby="lead-title" data-wa="{{ site.phone }}">
+  <div class="lead-box">
+    <button type="button" class="lead-x" aria-label="Close">✕</button>
+    <form id="lead-form" novalidate>
+      <h2 id="lead-title">Book a school visit</h2>
+      <p class="s">Leave your number and the school will call you to fix a time.</p>
+      <label for="lead-name">Parent's name</label>
+      <input id="lead-name" name="name" autocomplete="name" required>
+      <label for="lead-phone">Mobile number</label>
+      <input id="lead-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" required>
+      <label for="lead-class">Class you're looking for</label>
+      <select id="lead-class" name="class" required>
+        <option value="" disabled selected>Choose a class</option>
+        <option>Playgroup (2 to 3 years)</option>
+        <option>Nursery (3 to 4 years)</option>
+        <option>Junior KG (4 to 5 years)</option>
+        <option>Senior KG (5 to 6 years)</option>
+        <option>Not sure yet</option>
+      </select>
+      <label for="lead-area">Area / locality <span class="opt">(optional)</span></label>
+      <input id="lead-area" name="area" autocomplete="address-level2" placeholder="e.g. Market Yard">
+      <div class="lead-hp" aria-hidden="true"><label for="lead-web">Leave this empty</label><input id="lead-web" name="website" tabindex="-1" autocomplete="off"></div>
+      <label class="consent"><input type="checkbox" id="lead-ok" required><span>I agree to be contacted about my enquiry and accept the <a href="/legal/#privacy" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
+      <button class="btn leaf" id="lead-send" type="submit">Book my visit</button>
+      <p class="note" id="lead-note" aria-live="polite"></p>
+    </form>
+    <div class="lead-result" id="lead-result" hidden aria-live="polite">
+      <h2 id="lead-result-title" tabindex="-1"></h2>
+      <p id="lead-result-text"></p>
+      <a class="btn wa" id="lead-wa" href="https://wa.me/{{ site.phone }}" target="_blank" rel="noopener"></a>
+      <button type="button" class="btn ghost lead-close2">Close</button>
+    </div>
+  </div>
+</dialog>
