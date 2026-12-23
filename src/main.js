@@ -4,7 +4,7 @@ const SCHOOL = {
   phoneShown: "+91 99229 66552",
   placeId: "ChIJb13T2SbAwjsRTuPPLKTbLVk", // Google Maps place
   mapsQuery: "Tender Buds Nursery School, Gulmohar Housing Society, Salisbury Park, Pune 411037",
-  formEndpoint: "https://script.google.com/macros/s/AKfycbwu6u0UHHDWuHGrM1S5c1pjw1MWEWyaOZsugWUntToIwtGaWFDP7-sFDLVsJhTQ03Oujg/exec",                      // Google Apps Script URL; empty = WhatsApp only. Gets the SAME URL as LEADS_URL in lead-popup.js
+  formEndpoint: "https://script.google.com/macros/s/AKfycbwmzHzb2L3KTFYaPbAD7gk7Zurt78LrTpMzlr6a5614RGKaOMjK4YmBk2cH2ByGdD5bog/exec",                      // Google Apps Script URL; empty = WhatsApp only. Gets the SAME URL as LEADS_URL in lead-popup.js
 };
 /* ================================================================== */
 

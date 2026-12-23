@@ -1,5 +1,5 @@
 /* "Book a school visit" popup. Saves a lead to the school's Google Sheet and always keeps WhatsApp as a way to reach the school. */
-const LEADS_URL = "https://script.google.com/macros/s/AKfycbwu6u0UHHDWuHGrM1S5c1pjw1MWEWyaOZsugWUntToIwtGaWFDP7-sFDLVsJhTQ03Oujg/exec"; // Google Apps Script web-app URL (/exec). Empty = open WhatsApp instead. Use the SAME URL as formEndpoint in main.js.
+const LEADS_URL = "https://script.google.com/macros/s/AKfycbwmzHzb2L3KTFYaPbAD7gk7Zurt78LrTpMzlr6a5614RGKaOMjK4YmBk2cH2ByGdD5bog/exec"; // Google Apps Script web-app URL (/exec). Empty = open WhatsApp instead. Use the SAME URL as formEndpoint in main.js.
 
 (() => {
   const dlg = document.getElementById("lead-dialog");
